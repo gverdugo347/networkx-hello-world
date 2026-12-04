@@ -34,7 +34,8 @@ jobs:
                 type=ref,event=branch
                 type=semver,pattern={{version}}
 
-
+ 
+    
 
       - name: builds and pushes image
         uses: docker/build-push-action@v6
